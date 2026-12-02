@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf8ef">
+  <meta name="description" content="제주 인석이네 귤이랑농원의 12월 수확 풍경과 감귤 10kg 한 상자 주문 안내">
+  <title>준혁이네 감귤 · 제주 인석이네 귤이랑농원</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="page.js" defer></script>
+</head>
+<body id="top">
+  <a href="#main" class="skip">본문으로</a>
+  <header class="mast">
+    <nav aria-label="페이지 메뉴"><a href="#journal">귤밭 일지</a><a href="#box">감귤 한 상자</a></nav>
+    <a href="#top" class="brand"><i class="symbol" aria-hidden="true"></i>준혁이네 감귤</a>
+    <a class="order-link" href="#order">주문 문의</a>
+  </header>
+  <div class="rail" aria-hidden="true"><div class="rail-track"><span>JEJU CITRUS FARM <i></i> 준혁이네 감귤 <i></i> WINTER HARVEST <i></i></span></div></div>
+  <main id="main">
+    <section class="campaign" aria-label="겨울 감귤 캠페인">
+      <div class="screen">
+        <article id="citrus" class="scene fruit-scene">
+          <img class="campaign-art" src="assets/citrus-campaign.webp" alt="껍질과 단면을 담은 감귤 캠페인 연출 이미지" fetchpriority="high">
+          <div class="hero-copy">
+            <p class="eyebrow"><i></i>인석이네 귤이랑농원</p>
+            <h1><span><strong>제주 감귤</strong></span><span><strong>한 상자</strong></span></h1>
+            <a class="btn" href="#box">10kg 감귤 살펴보기</a>
+          </div>
+        </article>
+        <article id="film" class="scene film-scene" hidden>
+          <div class="film-media"><video muted playsinline preload="none" poster="assets/orchard-poster.webp" aria-label="제주 귤밭에서 사람들과 함께 귤을 수확하는 무음 영상"><source src="assets/orchard-film.mp4" type="video/mp4"></video>
+            <button type="button" class="play" aria-label="수확 영상 재생">재생</button></div>
+          <div class="hero-copy"><p class="eyebrow"><i></i>2026년 12월 2일</p><h2><span><strong>귤 따는</strong></span><span><strong>오후</strong></span></h2><a href="#journal" class="btn film-btn">수확 일지 보기</a></div>
+        </article>
+      </div>
+      <div class="selector"><span class="issue" aria-hidden="true">JEJU <i></i> DEC 2026</span><div class="scene-buttons" aria-label="캠페인 장면 선택"><button type="button" aria-controls="citrus" aria-pressed="true">제주 감귤</button><button type="button" aria-controls="film" aria-pressed="false">귤밭 필름</button></div><span class="counter" aria-hidden="true"><b>01</b> / 02</span></div>
+    </section>
+    <section id="journal" class="journal">
+      <div class="journal-panorama">
+        <video muted playsinline loop preload="none" poster="assets/orchard-panorama.webp" aria-hidden="true">
+          <source src="assets/orchard-panorama.mp4" type="video/mp4">
+        </video>
+        <div class="panorama-title"><p class="english">FIELD NOTES</p><h2>12월의 귤밭</h2></div>
+        <button type="button" class="panorama-toggle" aria-label="풍경 영상 재생"></button>
+      </div>
+      <div class="contact-sheet">
+        <figure class="journal-film">
+          <div><video controls muted playsinline preload="metadata" poster="assets/harvest-journal.webp" aria-label="두 분이 나란히 귤을 따는 모습과 가지에 열린 감귤을 담은 무음 영상">
+            <source src="assets/harvest-journal.mp4" type="video/mp4">
+          </video></div>
+        </figure>
+        <figure class="workshop"><div><img src="assets/shed.webp" alt="작업장 옆에 차곡차곡 쌓인 노란 수확 상자" loading="lazy"></div></figure>
+        <figure><div><img src="assets/branches.webp" alt="잎 아래에 감귤이 열린 나무" loading="lazy"></div></figure>
+        <figure><div><img src="assets/basket.webp" alt="파란 감귤 바구니 옆에 선 사람" loading="lazy"></div></figure>
+      </div>
+    </section>
+    <section id="box" class="box">
+      <div class="box-visual"><span aria-hidden="true">10<span>kg</span></span><img src="assets/parcel.webp" loading="lazy" alt="빨간 끈을 묶은 농원의 실제 감귤 상자"></div>
+      <div class="box-copy"><p class="english">FROM OUR FARM</p><h2>자갈밭에서<br>자란 감귤</h2><p>껍질에 긁힌 자국이 있는 귤도 함께 담겨요<br>껍질에 보이는 하얀 가루는 농원에서 뿌린 칼슘제예요</p><dl><div><dt>농원</dt><dd>인석이네 귤이랑농원</dd></div><div><dt>포장 단위</dt><dd>10kg 한 상자</dd></div></dl><a href="#order" class="btn dark">주문 방법 보기</a></div>
+    </section>
+    <section class="letter" aria-labelledby="letter-title">
+      <div class="letter-copy">
+        <h2 id="letter-title">농원에서 온 편지</h2>
+        <blockquote>
+          <p>올 한해도 저희 감귤농원을 찾아 주셔서 정말 감사합니다</p>
+          <p>아무쪼록 건강하시고,<br>무탈한 나날이 되시길 바랍니다</p>
+        </blockquote>
+        <p class="sender">인석이네 귤이랑농원</p>
+      </div>
+      <figure><a href="assets/farm-letter-full.webp" aria-label="농원 편지 사진 원래 크기로 보기"><img src="assets/farm-letter-full.webp" alt="농원에서 찍은 A4 편지 전체" loading="lazy" width="1200" height="1600"></a></figure>
+    </section>
+  </main>
+  <footer id="order"><div class="footer-grid"><div><p class="english">ORDER</p><h2>감귤 주문 문의</h2><p>성함, 전화번호, 받으실 주소와 10kg 상자 수를 문자로 알려주세요<br>가격과 배송 일정은 농원에 문의해 주세요</p></div>
+    <div class="phone-block"><span>인석이네 귤이랑농원</span><a class="phone" href="tel:01096010324">010-9601-0324</a><a class="btn" href="sms:01096010324">농원에 문자 쓰기</a></div></div>
+    <details><summary>상자를 받으면 어떻게 살펴보나요?</summary><p>상자를 뒤집어 아래쪽 귤부터 확인해 주세요<br>농원에서는 배송 중 깨진 귤을 먼저 골라내라고 안내하고 있어요</p></details>
+    <div class="colophon"><b>준혁이네 감귤</b><a href="#top">처음으로</a></div>
+  </footer>
+</body>
+</html>
+
